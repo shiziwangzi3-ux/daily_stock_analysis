@@ -4,6 +4,6 @@
 
 - 个股智能分析：latest_stock_analysis.md
 - A股大盘复盘：latest_market_review.md
-- 来源工作流：https://github.com/shiziwangzi3-ux/daily_stock_analysis/actions/runs/45883369218
-- 工作流编号：92
-- 保存时间：2026-11-27 03:29:54
+- 来源工作流：https://github.com/shiziwangzi3-ux/daily_stock_analysis/actions/runs/46533362053
+- 工作流编号：94
+- 保存时间：2026-12-01 07:13:16
